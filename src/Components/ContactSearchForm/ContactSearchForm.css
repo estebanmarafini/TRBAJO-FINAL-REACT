@@ -24,6 +24,7 @@
 .input-busqueda:focus{
 
     border: none;
+    outline: none;
 }
 
 .icono-busqueda{
