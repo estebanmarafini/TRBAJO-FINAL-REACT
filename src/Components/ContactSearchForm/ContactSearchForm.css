@@ -1,0 +1,32 @@
+
+.form-busqueda{
+
+    padding: 0px 5px;
+    background-color: #f6f5f4;
+    display: flex;
+    align-items: center;
+     height: 40px;
+     border-radius: 100px;
+     margin-bottom: 5px;
+    
+}
+
+.input-busqueda{
+
+    background-color: #f6f5f4;
+    width: 100%;
+    border-style: none;
+    padding: 10px; 
+    border-radius: 25%;
+    padding-left: 1px;
+}
+
+.input-busqueda:focus{
+
+    border: none;
+}
+
+.icono-busqueda{
+
+    background-color: #f6f5f4;
+}

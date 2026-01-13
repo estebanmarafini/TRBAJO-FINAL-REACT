@@ -1,0 +1,62 @@
+textarea {
+
+    border-radius: 100px;
+    border-style: none;
+    box-shadow: 0.5px 0.5px 2px;
+    padding-top: 8px;
+    padding-left: 12px;
+    resize: none;
+    font-size: 16px;
+}
+
+.icono-enviar {
+
+    font-size: 45px;
+    border-style: none;
+    background-color: #1daa61;
+    color: white;
+    border-radius: 50%;
+    padding: 5px;
+    margin-left: 2px;
+
+}
+
+.boton-mensaje {
+    border-style: none;
+}
+
+.form-agregar-mje {
+
+    border-top: 0.5px solid #dad5ce;
+    padding-top: 15px;
+    width: 100%;
+    margin-bottom: 15px;
+
+
+}
+
+.campo-mje {
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 1%;
+    padding-top: 16px;
+    height: 50px;
+
+}
+
+
+@media screen and (max-width: 450px) {
+    .campo-mje {
+        width: 85%;
+        margin-left: 2%;
+        margin-right: 2%;
+    }
+
+    .icono-enviar {
+        font-size: 35px;
+    }
+
+    textarea {
+        font-size: 14px;
+    }
+}

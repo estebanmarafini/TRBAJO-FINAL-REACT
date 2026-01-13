@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.contactList {
+    width: 435px;
+
+}
+
+a {
+    color: black;
+}
+
+.contact-item {
+    display: grid;
+    grid-template-columns: 50px 282px auto;
+    grid-template-rows: auto auto;
+    margin-bottom: 3px;
+    max-width: 422px;
+    column-gap: 10px;
+    padding: 5px 0px 5px 10px;
+    border-radius: 12px;
+    margin-right: 5px;
+}
+
+
+.contact-item:hover {
+    background-color: #f6f5f4;
+}
+
+.contact-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    grid-column: 1/ span 1;
+    grid-row: 1/ span 2;
+
+}
+
+
+.nombre-contacto {
+    grid-column: 2/ span 1;
+    grid-row: 1/ span 1;
+    font-size: 16px;
+    font-weight: 500;
+
+
+
+
+
+}
+
+
+.ultimo-mje {
+    grid-column: 2/ span 1;
+    grid-row: 2 / span 1;
+    color: #837479;
+    font-size: 14px;
+}
+
+
+.no-leidos {
+    grid-column: 3/ span 1;
+    grid-row: 2/ span 1;
+    background-color: #1daa61;
+    color: white;
+    font-weight: 400;
+    font-size: 12px;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    padding-top: 3px;
+    justify-self: end;
+}
+
+.fecha {
+    font-size: 14px;
+}
+
+@media screen and (max-width: 1000px) {
+    .contactList {
+        width: 100%;
+        /* Take full width of the sidebar container */
+    }
+
+    .contact-item {
+        width: 98%;
+        max-width: none;
+        /* Remove fixed max-width */
+        grid-template-columns: 50px 1fr auto;
+        /* Flexible middle column */
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .contactList {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .contact-item {
+        grid-template-columns: 50px 1fr auto;
+        padding: 5px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .contactList {
+        width: 100%;
+        margin-bottom: 20px;
+        /* Space between list and messages when stacked */
+    }
+
+    .contact-item {
+        grid-template-columns: 50px 1fr auto;
+        padding: 10px;
+    }
+
+    .nombre-contacto {
+        font-size: 15px;
+    }
+
+    .ultimo-mje {
+        font-size: 13px;
+    }
+}
